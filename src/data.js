@@ -76,6 +76,23 @@ export const projects = [
       "/projects_images/edu2.png"
     ],
   },
+  
+  {
+    id: "04",
+    title: "Sua-Intellilearn",
+    blurb: "a web-based Electronic Learning Management System developed for Saint Uriel Academy of Taguig City. It streamlines academic management through student and teacher portals, attendance and grade monitoring, quiz management, and AI-powered features that assist teachers in identifying at-risk students and improving learning support.",
+    stack: ["MySQL", "CSS", "JS", "HTML", "OpenRouter API"],
+    link: "#",
+    repo: "https://github.com/FRENZZzy1/SUA-INTELLILEARN",
+    gallery: [
+      "/projects_images/SUA/login.png",
+      "/projects_images/SUA/dashboard.png",
+      "/projects_images/SUA/Quiz.png",
+      "/projects_images/SUA/Quiz_Gen.png",
+      "/projects_images/SUA/AI_analyzer.png"
+    ],
+  },
+
 ];
 
 // Work / internship / freelance history, most recent first.
@@ -95,8 +112,18 @@ export const experience = [
 
 // Certificates / courses. `image` can be a photo of the certificate.
 export const certificates = [
-  {
+  
+    {
     id: "c01",
+    title: "Ethical Hacking Essentials",
+    issuer: "EC-Council",
+    date: "2026",
+    image: "EHE.png",
+    link: "",
+  },
+  
+  {
+    id: "c02",
     title: "AI Fundamentals: Foundation of Understanding AI",
     issuer: "Cisco Networking Academy",
     date: "2026",
@@ -105,7 +132,7 @@ export const certificates = [
   },
 
   {
-    id: "c02",
+    id: "c03",
     title: "JavaScript Essentials l",
     issuer: "Cisco Networking Academy",
     date: "2026",
@@ -114,7 +141,7 @@ export const certificates = [
   },
 
   {
-    id: "c03",
+    id: "c04",
     title: "Java Fundamentals",
     issuer: "Oracle",
     date: "2024",
