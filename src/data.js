@@ -12,7 +12,7 @@ export const profile = {
   github: "https://github.com/FRENZZzy1",
   linkedin: "www.linkedin.com/in/pallerfrenz",
 
-  resumeUrl: "#", // point this at a hosted PDF once you have one
+  resumeUrl: "/FrenzPaller_Resume.pdf",
 
   // Put a real photo at public/images/profile.jpg (or any path under public/)
   // and update this to match, e.g. "/images/profile.jpg".
