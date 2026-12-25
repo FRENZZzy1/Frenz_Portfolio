@@ -92,6 +92,16 @@ export const projects = [
       "/projects_images/SUA/AI_analyzer.png"
     ],
   },
+  {
+    id: "05",
+    title: "Ayaw Bayad",
+    blurb: "An ongoing web application project. Try the live deployment to explore its current features as development continues.",
+    stack: [],
+    link: "https://ayawbayad.vercel.app/",
+    repo: "#",
+    status: "In Development",
+    gallery: [],
+  },
 
 ];
 

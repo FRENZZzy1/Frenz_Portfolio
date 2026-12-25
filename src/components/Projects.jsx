@@ -88,7 +88,14 @@ function ProjectCard({ project, index, total, onOpenGallery }) {
             </span>
           </div>
 
-          <h3 className="mt-8 font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{project.title}</h3>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <h3 className="font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{project.title}</h3>
+            {project.status && (
+              <span className="rounded-full border border-volt/30 bg-volt/10 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-volt">
+                {project.status}
+              </span>
+            )}
+          </div>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-muted">{project.blurb}</p>
 
           <ul className="mt-6 flex flex-wrap gap-2">
