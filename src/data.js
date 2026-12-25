@@ -94,13 +94,19 @@ export const projects = [
   },
   {
     id: "05",
-    title: "Ayaw Bayad",
-    blurb: "An ongoing web application project. Try the live deployment to explore its current features as development continues.",
+    title: "Ayaw Bayad?",
+    blurb: '"Ayaw Bayad?" is an web app that helps you keep track of the money you lend and borrow from your friends. You can record debts, check who still owes you, track repayments, and keep everything organized so no one forgets who owes whom.',
     stack: [],
     link: "https://ayawbayad.vercel.app/",
     repo: "#",
     status: "In Development",
-    gallery: [],
+    gallery: [
+      "/projects_images/ayaw/login.png",
+      "/projects_images/ayaw/register.png",
+      "/projects_images/ayaw/code.png",
+      "/projects_images/ayaw/dashboard.png",
+      "/projects_images/ayaw/sure.png",
+    ],
   },
 
 ];
